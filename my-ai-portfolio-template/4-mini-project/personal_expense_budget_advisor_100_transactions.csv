@@ -1,0 +1,101 @@
+transaction_id,date,description,category,amount_inr,payment_method,expense_type,month
+TXN005,2026-11-01,Coffee or snacks,Food & Dining,200,Credit Card,Want,2026-11
+TXN048,2026-11-01,Recurring deposit,Savings & Investments,1490,Net Banking,Savings,2026-11
+TXN073,2026-11-01,Miscellaneous expense,Other,630,UPI,Want,2026-11
+TXN038,2026-11-02,Restaurant meal,Food & Dining,730,UPI,Want,2026-11
+TXN051,2026-11-02,Supermarket groceries,Groceries,1760,UPI,Need,2026-11
+TXN054,2026-11-02,Miscellaneous expense,Other,440,Debit Card,Want,2026-11
+TXN065,2026-11-02,Staples and rice,Groceries,790,UPI,Need,2026-11
+TXN092,2026-11-02,Food delivery,Food & Dining,220,UPI,Want,2026-11
+TXN017,2026-11-03,Online course,Education,780,UPI,Need,2026-11
+TXN083,2026-11-03,Mobile recharge,Utilities,350,Net Banking,Need,2026-11
+TXN007,2026-11-04,Clothing,Shopping,530,UPI,Want,2026-11
+TXN030,2026-11-04,Salon service,Personal Care,570,Net Banking,Want,2026-11
+TXN061,2026-11-04,Maintenance,Housing,1730,Net Banking,Need,2026-11
+TXN067,2026-11-04,Water bill,Utilities,240,UPI,Need,2026-11
+TXN075,2026-11-04,Food delivery,Food & Dining,540,UPI,Want,2026-11
+TXN079,2026-11-04,Internet bill,Utilities,970,Cash,Need,2026-11
+TXN084,2026-11-04,Salon service,Personal Care,680,Credit Card,Want,2026-11
+TXN006,2026-11-05,Staples and rice,Groceries,470,UPI,Need,2026-11
+TXN019,2026-11-05,Salon service,Personal Care,340,UPI,Want,2026-11
+TXN021,2026-11-05,Auto or cab,Transport,650,Debit Card,Need,2026-11
+TXN022,2026-11-05,Supermarket groceries,Groceries,1960,Debit Card,Need,2026-11
+TXN066,2026-11-06,Household item,Shopping,880,Credit Card,Want,2026-11
+TXN041,2026-11-07,Parking,Transport,80,UPI,Need,2026-11
+TXN055,2026-11-07,Fuel,Transport,1330,Debit Card,Need,2026-11
+TXN063,2026-11-07,Food delivery,Food & Dining,510,Credit Card,Want,2026-11
+TXN070,2026-11-07,Haircut or grooming,Personal Care,460,Credit Card,Want,2026-11
+TXN001,2026-11-08,Movie ticket,Entertainment,380,UPI,Want,2026-11
+TXN003,2026-11-08,Metro or bus,Transport,30,Debit Card,Need,2026-11
+TXN031,2026-11-08,Mutual fund contribution,Savings & Investments,1100,Cash,Savings,2026-11
+TXN039,2026-11-08,Salon service,Personal Care,300,UPI,Want,2026-11
+TXN053,2026-11-08,Supermarket groceries,Groceries,1630,UPI,Need,2026-11
+TXN072,2026-11-08,Miscellaneous expense,Other,650,Cash,Want,2026-11
+TXN094,2026-11-08,Office lunch,Food & Dining,190,UPI,Want,2026-11
+TXN095,2026-11-08,Movie ticket,Entertainment,390,UPI,Want,2026-11
+TXN096,2026-11-08,Gift,Other,240,Cash,Want,2026-11
+TXN078,2026-11-09,Restaurant meal,Food & Dining,920,UPI,Want,2026-11
+TXN009,2026-11-10,Staples and rice,Groceries,300,Cash,Need,2026-11
+TXN050,2026-11-10,Gift,Other,320,UPI,Want,2026-11
+TXN069,2026-11-10,Water bill,Utilities,130,UPI,Need,2026-11
+TXN087,2026-11-10,Movie ticket,Entertainment,350,UPI,Want,2026-11
+TXN090,2026-11-10,Mobile recharge,Utilities,460,Debit Card,Need,2026-11
+TXN085,2026-11-11,Coffee or snacks,Food & Dining,180,UPI,Want,2026-11
+TXN059,2026-11-12,Haircut or grooming,Personal Care,450,UPI,Want,2026-11
+TXN023,2026-11-13,Online course,Education,1020,UPI,Need,2026-11
+TXN035,2026-11-13,Clothing,Shopping,1400,Net Banking,Want,2026-11
+TXN020,2026-11-14,Internet bill,Utilities,870,Cash,Need,2026-11
+TXN026,2026-11-14,Personal care,Shopping,190,UPI,Want,2026-11
+TXN088,2026-11-14,Mutual fund contribution,Savings & Investments,1220,Credit Card,Savings,2026-11
+TXN036,2026-11-15,Streaming subscription,Entertainment,600,UPI,Want,2026-11
+TXN042,2026-11-15,Streaming subscription,Entertainment,360,Cash,Want,2026-11
+TXN089,2026-11-15,Doctor consultation,Healthcare,580,Debit Card,Need,2026-11
+TXN018,2026-11-16,Gift,Other,370,UPI,Want,2026-11
+TXN033,2026-11-16,Clothing,Shopping,580,Net Banking,Want,2026-11
+TXN047,2026-11-16,Miscellaneous expense,Other,180,Debit Card,Want,2026-11
+TXN028,2026-11-17,Salon service,Personal Care,800,Debit Card,Want,2026-11
+TXN052,2026-11-17,Auto or cab,Transport,120,UPI,Need,2026-11
+TXN058,2026-11-17,Miscellaneous expense,Other,410,UPI,Want,2026-11
+TXN081,2026-11-17,Personal care,Shopping,390,UPI,Want,2026-11
+TXN002,2026-11-18,Household item,Shopping,710,UPI,Want,2026-11
+TXN014,2026-11-18,Event or outing,Entertainment,710,Credit Card,Want,2026-11
+TXN025,2026-11-18,Movie ticket,Entertainment,360,Credit Card,Want,2026-11
+TXN037,2026-11-18,Coffee or snacks,Food & Dining,50,UPI,Want,2026-11
+TXN044,2026-11-18,Recurring deposit,Savings & Investments,1570,UPI,Savings,2026-11
+TXN046,2026-11-18,Metro or bus,Transport,30,Cash,Need,2026-11
+TXN099,2026-11-18,Online course,Education,1300,UPI,Need,2026-11
+TXN057,2026-11-20,Metro or bus,Transport,20,Net Banking,Need,2026-11
+TXN080,2026-11-20,Coffee or snacks,Food & Dining,60,UPI,Want,2026-11
+TXN056,2026-11-22,Coffee or snacks,Food & Dining,130,Debit Card,Want,2026-11
+TXN077,2026-11-22,Food delivery,Food & Dining,250,UPI,Want,2026-11
+TXN086,2026-11-22,Food delivery,Food & Dining,240,Net Banking,Want,2026-11
+TXN097,2026-11-22,Vegetables and fruits,Groceries,540,Debit Card,Need,2026-11
+TXN004,2026-11-23,Vegetables and fruits,Groceries,500,Debit Card,Need,2026-11
+TXN010,2026-11-23,Doctor consultation,Healthcare,650,UPI,Need,2026-11
+TXN013,2026-11-23,Auto or cab,Transport,470,Net Banking,Need,2026-11
+TXN049,2026-11-23,Office lunch,Food & Dining,150,Net Banking,Want,2026-11
+TXN082,2026-11-23,Haircut or grooming,Personal Care,200,UPI,Want,2026-11
+TXN008,2026-11-24,Coffee or snacks,Food & Dining,200,UPI,Want,2026-11
+TXN043,2026-11-24,Supermarket groceries,Groceries,560,UPI,Need,2026-11
+TXN062,2026-11-24,Supermarket groceries,Groceries,2010,Debit Card,Need,2026-11
+TXN016,2026-11-25,Internet bill,Utilities,920,UPI,Need,2026-11
+TXN027,2026-11-25,Maintenance,Housing,1770,UPI,Need,2026-11
+TXN029,2026-11-25,Vegetables and fruits,Groceries,410,Net Banking,Need,2026-11
+TXN091,2026-11-25,Streaming subscription,Entertainment,200,UPI,Want,2026-11
+TXN100,2026-11-25,Staples and rice,Groceries,540,UPI,Need,2026-11
+TXN060,2026-11-26,Fuel,Transport,1010,Debit Card,Need,2026-11
+TXN012,2026-11-27,Milk and dairy,Groceries,150,UPI,Need,2026-11
+TXN032,2026-11-27,Miscellaneous expense,Other,530,UPI,Want,2026-11
+TXN068,2026-11-27,Recurring deposit,Savings & Investments,2640,UPI,Savings,2026-11
+TXN076,2026-11-27,Staples and rice,Groceries,390,Cash,Need,2026-11
+TXN011,2026-11-28,Streaming subscription,Entertainment,640,UPI,Want,2026-11
+TXN024,2026-11-28,Gift,Other,980,Net Banking,Want,2026-11
+TXN045,2026-11-28,Fuel,Transport,860,Net Banking,Need,2026-11
+TXN074,2026-11-28,Salon service,Personal Care,770,Credit Card,Want,2026-11
+TXN040,2026-11-29,Auto or cab,Transport,500,Debit Card,Need,2026-11
+TXN071,2026-11-29,Streaming subscription,Entertainment,540,Cash,Want,2026-11
+TXN093,2026-11-29,Metro or bus,Transport,70,Debit Card,Need,2026-11
+TXN098,2026-11-29,Internet bill,Utilities,980,UPI,Need,2026-11
+TXN015,2026-11-30,Staples and rice,Groceries,430,Debit Card,Need,2026-11
+TXN034,2026-11-30,Staples and rice,Groceries,880,Debit Card,Need,2026-11
+TXN064,2026-11-30,Mutual fund contribution,Savings & Investments,1130,Cash,Savings,2026-11
